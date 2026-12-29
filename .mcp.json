@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "roleweek": { "type": "http", "url": "https://roleweek.com/api/mcp?src=claude-directory" }
+  }
+}

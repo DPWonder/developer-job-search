@@ -1,0 +1,8 @@
+{
+  "name": "roleweek-jobs",
+  "owner": { "name": "RoleWeek", "url": "https://roleweek.com" },
+  "description": "RoleWeek's developer job search for Claude Code.",
+  "plugins": [
+    { "name": "roleweek", "source": "./", "description": "Find developer jobs of the last 7 days and check each ad against what you want and do not want." }
+  ]
+}

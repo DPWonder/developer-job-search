@@ -1,0 +1,21 @@
+{
+  "name": "roleweek",
+  "displayName": "RoleWeek developer job search",
+  "version": "1.0.0",
+  "description": "Find developer jobs posted in the last 7 days in the US and Canada, and check each job ad against what you want and do not want, with the ad's own words.",
+  "author": {
+    "name": "RoleWeek",
+    "url": "https://roleweek.com"
+  },
+  "homepage": "https://roleweek.com/mcp/",
+  "repository": "https://github.com/DPWonder/developer-job-search",
+  "license": "MIT-0",
+  "keywords": [
+    "jobs",
+    "job search",
+    "developer jobs",
+    "remote jobs",
+    "career"
+  ],
+  "privacyPolicyUrl": "https://roleweek.com/privacy/"
+}
