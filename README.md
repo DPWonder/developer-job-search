@@ -1,4 +1,4 @@
-# Developer job search
+# Developer job search: a skill for Claude, Codex and Cursor
 
 A skill for Claude, Claude Code, Codex, Cursor and other AI agents. You say what you want and what you do
 not want. It finds developer and tech jobs posted in the last 7 days in the United States and Canada, reads
